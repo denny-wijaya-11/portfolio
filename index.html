@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Denny Jovan Wijaya — Mahasiswa Sistem Informasi | Portfolio</title>
+    <meta name="description" content="Portfolio Denny Jovan Wijaya — Mahasiswa Sistem Informasi di IBI Kesatuan, berpengalaman di JavaScript, Python, Next.js, dan Figma. Ketua Umum HIPMI PT Kesatuan.">
+    <meta name="keywords" content="Denny Jovan Wijaya, Sistem Informasi, Portfolio, Web Developer, IBI Kesatuan">
+    <meta name="author" content="Denny Jovan Wijaya">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Effects -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-content">
+            <a href="#" class="logo">DJW<span>.</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#skills">Keahlian</a></li>
+                <li><a href="#experience">Pengalaman</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===================== HERO SECTION ===================== -->
+    <section id="home" class="hero">
+        <div class="hero-content hidden">
+            <h2 class="greeting">Halo, saya</h2>
+            <h1 class="name">Denny Jovan Wijaya</h1>
+            <h3 class="role" id="typedRole">
+                <span class="typed-text"></span><span class="cursor"></span>
+            </h3>
+            <p class="hero-bio">
+                Mahasiswa Sistem Informasi yang berdedikasi tinggi dengan keahlian di bidang
+                pemrograman dan perancangan antarmuka. Siap berkontribusi dalam lingkungan kerja yang dinamis.
+            </p>
+            <p class="location">
+                <i class="fas fa-map-marker-alt"></i> Kab. Bogor, Jawa Barat &nbsp;·&nbsp;
+                <i class="fas fa-university"></i> Institut Bisnis dan Informatika Kesatuan
+            </p>
+            <div class="social-links">
+                <a href="https://github.com/denny-wijaya-11" target="_blank" rel="noopener" class="social-icon" title="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.instagram.com/only.joevan11/" target="_blank" rel="noopener" class="social-icon" title="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/denny-wijaya-5a39703b5/" target="_blank" rel="noopener" class="social-icon" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="mailto:dennyjovanwijaya11@gmail.com" class="social-icon" title="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+            <div class="hero-buttons">
+                <a href="#about" class="btn btn-primary"><i class="fas fa-user"></i> Kenali Saya</a>
+                <a href="#contact" class="btn"><i class="fas fa-paper-plane"></i> Hubungi Saya</a>
+            </div>
+        </div>
+        <div class="hero-image hidden">
+            <div class="image-wrapper">
+                <img src="images/Profile Picture.jpeg" alt="Denny Jovan Wijaya — Mahasiswa Sistem Informasi">
+            </div>
+            <div class="image-decoration top-badge">
+                <i class="fas fa-code"></i> Full-Stack Dev
+            </div>
+            <div class="image-decoration bottom-badge">
+                <i class="fas fa-trophy"></i> Top 100 Hackathon
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== ABOUT SECTION ===================== -->
+    <section id="about" class="about">
+        <div class="container hidden">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-user"></i> Tentang</span>
+                <h2 class="section-title">Tentang Saya</h2>
+                <p class="section-subtitle">Mengenal lebih dekat perjalanan, minat, dan dedikasi saya di dunia teknologi informasi.</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Saya adalah <strong>Denny Jovan Wijaya</strong>, mahasiswa aktif program studi <em>Sistem Informasi</em> di <strong>Institut Bisnis dan Informatika Kesatuan</strong>, Bogor.</p>
+                    <p>Memiliki keahlian komprehensif di bidang pemrograman (<em>JavaScript</em>, <em>Python</em>) dan perancangan antarmuka (<em>Figma</em>). Terbiasa bekerja secara terstruktur, dari tahap perancangan konsep awal hingga peluncuran aplikasi.</p>
+                    <p>Selain dunia teknologi, saya juga memiliki latar belakang unik di bidang <em>Desain Komunikasi Visual</em> (DKV) selama 2 semester di Universitas Bunda Mulia, serta pengalaman di <em>produksi film</em> — yang memperkaya perspektif kreatif saya.</p>
+                    <p>Saat ini menjabat sebagai <strong>Ketua Umum HIPMI PT Kesatuan</strong> periode 2026–2027, mengasah kemampuan kepemimpinan dan manajemen organisasi.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h4>Pendidikan Saat Ini</h4>
+                        <p>Institut Bisnis dan Informatika Kesatuan</p>
+                        <p>Sistem Informasi</p>
+                        <span class="stat-year">2024 — Sekarang</span>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-school"></i>
+                        <h4>Pendidikan Sebelumnya</h4>
+                        <p>SMA Tunas Harapan Bogor</p>
+                        <p>Jurusan IPA</p>
+                        <span class="stat-year">2021 — 2024</span>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-paint-brush"></i>
+                        <h4>Latar Belakang Kreatif</h4>
+                        <p>Universitas Bunda Mulia Serpong</p>
+                        <p>Desain Komunikasi Visual</p>
+                        <span class="stat-year">2024 — 2025</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== SKILLS SECTION ===================== -->
+    <section id="skills" class="skills">
+        <div class="container hidden">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-code"></i> Keahlian</span>
+                <h2 class="section-title">Kemampuan Teknis</h2>
+                <p class="section-subtitle">Teknologi dan tools yang saya kuasai untuk mengembangkan solusi digital.</p>
+            </div>
+            <div class="skills-grid stagger-children">
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fab fa-js-square"></i></div>
+                    <h3>JavaScript</h3>
+                    <p>Bahasa pemrograman utama untuk pengembangan web interaktif, baik di sisi klien maupun server.</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fab fa-python"></i></div>
+                    <h3>Python</h3>
+                    <p>Digunakan untuk Machine Learning, AI Engineering, dan scripting otomasi melalui Studi Independen.</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fab fa-react"></i></div>
+                    <h3>Next.js</h3>
+                    <p>Framework React untuk membangun aplikasi web modern dengan SSR, routing, dan performa optimal.</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fab fa-node-js"></i></div>
+                    <h3>Node.js</h3>
+                    <p>Runtime JavaScript di sisi server untuk membangun backend API dan layanan web yang scalable.</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fab fa-php"></i></div>
+                    <h3>PHP</h3>
+                    <p>Pengembangan web server-side untuk aplikasi dinamis dan integrasi dengan sistem database.</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fab fa-html5"></i></div>
+                    <h3>HTML & CSS</h3>
+                    <p>Fondasi pengembangan front-end untuk membangun struktur dan tampilan antarmuka web yang menarik.</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fab fa-figma"></i></div>
+                    <h3>Figma</h3>
+                    <p>Perancangan antarmuka pengguna (UI/UX) dengan pendekatan design thinking dan prototyping.</p>
+                </div>
+            </div>
+
+            <!-- Soft Skills -->
+            <h3 class="soft-skills-title">Kemampuan Non-Teknis</h3>
+            <div class="soft-skills-grid stagger-children">
+                <div class="soft-skill-item">
+                    <i class="fas fa-lightbulb"></i>
+                    <span>Problem Solving</span>
+                </div>
+                <div class="soft-skill-item">
+                    <i class="fas fa-tasks"></i>
+                    <span>Manajemen Proyek & Waktu</span>
+                </div>
+                <div class="soft-skill-item">
+                    <i class="fas fa-sync-alt"></i>
+                    <span>Adaptabilitas & Continuous Learning</span>
+                </div>
+                <div class="soft-skill-item">
+                    <i class="fas fa-search"></i>
+                    <span>Analisis Kebutuhan Sistem</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== EXPERIENCE SECTION ===================== -->
+    <section id="experience" class="experience">
+        <div class="container hidden">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-briefcase"></i> Pengalaman</span>
+                <h2 class="section-title">Pengalaman & Pencapaian</h2>
+                <p class="section-subtitle">Kompetisi, sertifikasi, dan pengalaman organisasi yang membentuk perjalanan profesional saya.</p>
+            </div>
+
+            <!-- Tabs -->
+            <div class="experience-tabs">
+                <button class="tab-btn active" data-tab="competition">Kompetisi & Sertifikasi</button>
+                <button class="tab-btn" data-tab="organization">Organisasi</button>
+                <button class="tab-btn" data-tab="project">Proyek & Pelatihan</button>
+            </div>
+
+            <!-- Tab: Competitions & Certifications -->
+            <div class="tab-content active" id="tab-competition">
+                <div class="exp-card">
+                    <div class="exp-card-header">
+                        <div class="exp-icon"><i class="fas fa-trophy"></i></div>
+                        <div class="exp-info">
+                            <h3>Top 100 Nasional Hackathon</h3>
+                            <span class="exp-org">Digital Cooperatives Expo 2026 — Kementrian Koperasi</span>
+                        </div>
+                    </div>
+                    <p>Berhasil masuk Top 100 dari seluruh peserta nasional dalam kompetisi hackathon yang diselenggarakan oleh Kementrian Koperasi Republik Indonesia.</p>
+                    <span class="exp-date"><i class="fas fa-calendar"></i> Juni 2026</span>
+                </div>
+
+                <div class="exp-card">
+                    <div class="exp-card-header">
+                        <div class="exp-icon"><i class="fab fa-google"></i></div>
+                        <div class="exp-info">
+                            <h3>Lomba Vibe Coding</h3>
+                            <span class="exp-org">Google Indonesia</span>
+                        </div>
+                    </div>
+                    <p>Peserta kompetisi coding yang diselenggarakan oleh Google Indonesia, mengasah kemampuan pemrograman di lingkungan kompetitif.</p>
+                    <span class="exp-date"><i class="fas fa-calendar"></i> Mei 2026</span>
+                </div>
+
+                <div class="exp-card">
+                    <div class="exp-card-header">
+                        <div class="exp-icon"><i class="fas fa-robot"></i></div>
+                        <div class="exp-info">
+                            <h3>AI Agent for Programming</h3>
+                            <span class="exp-org">IBM SkillsBuild University Education</span>
+                        </div>
+                    </div>
+                    <p>Bothcamp pelatihan intensif tentang penggunaan AI Agent dalam pemrograman melalui platform IBM SkillsBuild.</p>
+                    <span class="exp-date"><i class="fas fa-calendar"></i> 2026</span>
+                </div>
+
+                <div class="exp-card">
+                    <div class="exp-card-header">
+                        <div class="exp-icon"><i class="fas fa-bug"></i></div>
+                        <div class="exp-info">
+                            <h3>Troubleshoot Code Using IBM Bob</h3>
+                            <span class="exp-org">IBM SkillsBuild</span>
+                        </div>
+                    </div>
+                    <p>Sertifikasi dalam teknik debugging dan troubleshooting kode menggunakan tools AI dari IBM.</p>
+                    <span class="exp-date"><i class="fas fa-calendar"></i> Juli 2026</span>
+                </div>
+
+                <div class="exp-card">
+                    <div class="exp-card-header">
+                        <div class="exp-icon"><i class="fas fa-brain"></i></div>
+                        <div class="exp-info">
+                            <h3>Introduction to Large Language Models</h3>
+                            <span class="exp-org">IBM SkillsBuild</span>
+                        </div>
+                    </div>
+                    <p>Sertifikasi pengenalan konsep dan penerapan Large Language Models (LLM) dalam dunia teknologi.</p>
+                    <span class="exp-date"><i class="fas fa-calendar"></i> Juli 2026</span>
+                </div>
+
+                <div class="exp-card">
+                    <div class="exp-card-header">
+                        <div class="exp-icon"><i class="fas fa-film"></i></div>
+                        <div class="exp-info">
+                            <h3>Sertifikasi Lomba Film</h3>
+                            <span class="exp-org">Provinsi Jawa Barat — Universitas Pakuan Bogor</span>
+                        </div>
+                    </div>
+                    <p>Sertifikasi dalam kompetisi film tingkat provinsi Jawa Barat, menunjukkan kemampuan kreatif di bidang produksi visual.</p>
+                    <span class="exp-date"><i class="fas fa-calendar"></i> 2023</span>
+                </div>
+            </div>
+
+            <!-- Tab: Organization -->
+            <div class="tab-content" id="tab-organization">
+                <div class="exp-card">
+                    <div class="exp-card-header">
+                        <div class="exp-icon"><i class="fas fa-crown"></i></div>
+                        <div class="exp-info">
+                            <h3>Ketua Umum HIPMI PT Kesatuan</h3>
+                            <span class="exp-org">Himpunan Pengusaha Muda Indonesia — Perguruan Tinggi</span>
+                        </div>
+                    </div>
+                    <p>Memimpin organisasi HIPMI PT di lingkungan IBI Kesatuan, mengelola program kerja, dan membina anggota dalam pengembangan jiwa kewirausahaan.</p>
+                    <span class="exp-date"><i class="fas fa-calendar"></i> 2026 — 2027</span>
+                </div>
+
+                <div class="exp-card">
+                    <div class="exp-card-header">
+                        <div class="exp-icon"><i class="fas fa-microphone-alt"></i></div>
+                        <div class="exp-info">
+                            <h3>Ketua Pelaksana Talkshow HIPMI PT</h3>
+                            <span class="exp-org">Himpunan Pengusaha Muda Indonesia</span>
+                        </div>
+                    </div>
+                    <p>Memimpin penyelenggaraan acara talkshow bertema kewirausahaan untuk mahasiswa, dari perencanaan hingga pelaksanaan.</p>
+                    <span class="exp-date"><i class="fas fa-calendar"></i> 2025</span>
+                </div>
+
+                <div class="exp-card">
+                    <div class="exp-card-header">
+                        <div class="exp-icon"><i class="fas fa-users"></i></div>
+                        <div class="exp-info">
+                            <h3>Anggota HIPMI PT IBI Kesatuan</h3>
+                            <span class="exp-org">Himpunan Pengusaha Muda Indonesia</span>
+                        </div>
+                    </div>
+                    <p>Aktif berpartisipasi dalam kegiatan organisasi HIPMI PT, mengikuti pelatihan kewirausahaan dan networking.</p>
+                    <span class="exp-date"><i class="fas fa-calendar"></i> 2025 — 2026</span>
+                </div>
+            </div>
+
+            <!-- Tab: Projects & Training -->
+            <div class="tab-content" id="tab-project">
+                <div class="exp-card">
+                    <div class="exp-card-header">
+                        <div class="exp-icon"><i class="fas fa-laptop-code"></i></div>
+                        <div class="exp-info">
+                            <h3>Studi Independen Python ML & AI</h3>
+                            <span class="exp-org">Machine Learning & AI Engineering</span>
+                        </div>
+                    </div>
+                    <p>Program studi independen intensif yang fokus pada penguasaan Python untuk Machine Learning dan pengembangan sistem Artificial Intelligence.</p>
+                    <span class="exp-date"><i class="fas fa-calendar"></i> Agustus — Desember 2026</span>
+                </div>
+
+                <div class="exp-card">
+                    <div class="exp-card-header">
+                        <div class="exp-icon"><i class="fas fa-globe"></i></div>
+                        <div class="exp-info">
+                            <h3>Head Project: hipmora.my.id</h3>
+                            <span class="exp-org">Proyek Pengembangan Website</span>
+                        </div>
+                    </div>
+                    <p>Memimpin proyek pengembangan website <a href="https://www.hipmora.my.id" target="_blank" rel="noopener" style="color: var(--accent-3);">hipmora.my.id</a> — dari perancangan desain hingga deployment.</p>
+                    <span class="exp-date"><i class="fas fa-calendar"></i> 2026</span>
+                </div>
+
+                <div class="exp-card">
+                    <div class="exp-card-header">
+                        <div class="exp-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                        <div class="exp-info">
+                            <h3>Codecamp IBI Kesatuan</h3>
+                            <span class="exp-org">Information System CODECAMP</span>
+                        </div>
+                    </div>
+                    <p>Peserta program pelatihan coding intensif yang diselenggarakan oleh IBI Kesatuan untuk mahasiswa Sistem Informasi.</p>
+                    <span class="exp-date"><i class="fas fa-calendar"></i> Mei 2026</span>
+                </div>
+
+                <div class="exp-card">
+                    <div class="exp-card-header">
+                        <div class="exp-icon"><i class="fas fa-rocket"></i></div>
+                        <div class="exp-info">
+                            <h3>Coding Camp Software Engineering</h3>
+                            <span class="exp-org">RevoU</span>
+                        </div>
+                    </div>
+                    <p>Peserta program pelatihan Software Engineering dari RevoU, memperdalam keterampilan pengembangan perangkat lunak.</p>
+                    <span class="exp-date"><i class="fas fa-calendar"></i> September 2026</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CONTACT SECTION ===================== -->
+    <section id="contact" class="contact">
+        <div class="container hidden">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-envelope"></i> Kontak</span>
+                <h2 class="section-title">Hubungi Saya</h2>
+                <p class="section-subtitle">Tertarik untuk berkolaborasi atau ingin berdiskusi? Jangan ragu untuk menghubungi saya.</p>
+            </div>
+
+            <div class="contact-grid stagger-children">
+                <a href="mailto:dennyjovanwijaya11@gmail.com" class="contact-card">
+                    <div class="contact-card-icon"><i class="fas fa-envelope"></i></div>
+                    <h3>Email Pribadi</h3>
+                    <p>dennyjovanwijaya11@gmail.com</p>
+                </a>
+                <a href="mailto:252210056@student.ibik.ac.id" class="contact-card">
+                    <div class="contact-card-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3>Email Kampus</h3>
+                    <p>252210056@student.ibik.ac.id</p>
+                </a>
+                <a href="https://www.linkedin.com/in/denny-wijaya-5a39703b5/" target="_blank" rel="noopener" class="contact-card">
+                    <div class="contact-card-icon"><i class="fab fa-linkedin-in"></i></div>
+                    <h3>LinkedIn</h3>
+                    <p>Denny Wijaya</p>
+                </a>
+                <a href="https://github.com/denny-wijaya-11" target="_blank" rel="noopener" class="contact-card">
+                    <div class="contact-card-icon"><i class="fab fa-github"></i></div>
+                    <h3>GitHub</h3>
+                    <p>denny-wijaya-11</p>
+                </a>
+                <a href="https://www.instagram.com/only.joevan11/" target="_blank" rel="noopener" class="contact-card">
+                    <div class="contact-card-icon"><i class="fab fa-instagram"></i></div>
+                    <h3>Instagram</h3>
+                    <p>@only.joevan11</p>
+                </a>
+                <a href="tel:0881012020963" class="contact-card">
+                    <div class="contact-card-icon"><i class="fas fa-phone"></i></div>
+                    <h3>Telepon</h3>
+                    <p>0881-0120-20963</p>
+                </a>
+            </div>
+
+            <div class="contact-cta">
+                <h3>Mari Berkolaborasi! 🚀</h3>
+                <p>Saya selalu terbuka untuk peluang baru, proyek menarik, dan diskusi seputar teknologi.</p>
+                <a href="mailto:dennyjovanwijaya11@gmail.com" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Kirim Email</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 <a href="#">Denny Jovan Wijaya</a>. Dibuat dengan <i class="fas fa-heart" style="color: var(--accent-2);"></i> dan banyak kode.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
